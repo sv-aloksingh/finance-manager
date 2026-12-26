@@ -1,3 +1,20 @@
+# ==============================
+# LayoffTracker - Project files
+# ==============================
+
+# Python virtual environments
+backend/venv/
+backend/.venv/
+
+# Environment variables / secrets 
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
